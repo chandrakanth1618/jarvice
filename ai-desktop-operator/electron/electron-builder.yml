@@ -1,0 +1,9 @@
+directories:
+  output: dist
+files:
+  - "**/*"
+extraMetadata:
+  name: ai-desktop-operator
+  productName: AI Desktop Operator
+win:
+  target: nsis

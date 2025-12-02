@@ -1,0 +1,16 @@
+{
+  "name": "ai-desktop-operator-electron",
+  "private": true,
+  "version": "0.1.0",
+  "main": "main.js",
+  "scripts": {
+    "dev": "cross-env VITE_DEV_SERVER=http://localhost:5173 electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "cross-env": "7.0.3",
+    "electron": "32.1.2",
+    "electron-builder": "24.13.3"
+  },
+  "dependencies": {}
+}
